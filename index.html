@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Tulip Touch Café | 2D Illusion Experience</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- 3D Canvas -->
+    <canvas id="webgl-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo-container">
+            <img src="assets/logo.png" alt="Tulip Touch Logo" class="logo">
+            <span class="brand-name">Tulip Touch Café</span>
+        </div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">Experience</a>
+            <a href="#menu">Menu</a>
+            <a href="#visit">Visit Us</a>
+        </div>
+        <div class="nav-actions">
+            <a href="https://www.google.com/maps/dir//The+Tulip+Touch+Cafe,+Opposite+Galleria+Mall,+Akota,+Vadodara,+Gujarat" target="_blank" class="btn btn-outline">Get Directions</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Step Into A <br><span class="highlight">2D World</span></h1>
+                <p class="hero-subtitle">Experience Gujarat's finest monochrome illusion café serving authentic Italian & Fusion vegetarian cuisine.</p>
+                
+                <div class="hero-cta">
+                    <a href="https://www.zomato.com/vadodara/the-tulip-touch-cafe-akota" target="_blank" class="btn btn-primary"><i class="fa-solid fa-motorcycle"></i> Order on Zomato</a>
+                    <a href="https://www.swiggy.com/city/vadodara/the-tulip-touch-cafe-akota-rest874908" target="_blank" class="btn btn-secondary"><i class="fa-solid fa-bolt"></i> Order on Swiggy</a>
+                </div>
+            </div>
+            
+            <div class="hero-image-container">
+                <!-- Parallax Image layer -->
+                <div class="parallax-img-wrapper">
+                    <img src="assets/hero_bg.png" alt="2D Cafe Interior" class="parallax-img">
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span>Scroll to Explore</span>
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="section-container">
+                <div class="about-text">
+                    <h2 class="section-title">An Optical <span class="highlight">Illusion</span></h2>
+                    <p>Welcome to a space where reality blends with imagination. Our interior is meticulously designed in a black-and-white comic style, making you feel like you've stepped right into a sketchbook.</p>
+                    <p>Perfect for your next Instagram post, a cozy date, or a small gathering with friends.</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <h3>100%</h3>
+                            <p>Pure Veg</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>1st</h3>
+                            <p>2D Cafe in Gujarat</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="sketch-card">
+                        <div class="sketch-lines"></div>
+                        <img src="assets/food.png" alt="Gourmet Pasta">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Highlight Section -->
+        <section id="menu" class="menu-highlights">
+            <h2 class="section-title text-center">The Sketchbook <span class="highlight">Menu</span></h2>
+            <p class="text-center" style="margin-bottom: 2rem; font-size: 1.2rem; opacity: 0.8;"><i class="fa-solid fa-paintbrush"></i> Use your mouse to reveal the magic</p>
+            <div class="eraser-grid">
+                <div class="eraser-card">
+                    <div class="eraser-img-wrapper">
+                        <img src="assets/panipuri.png" alt="Italian Panipuri" class="img-bw">
+                        <img src="assets/panipuri.png" alt="Italian Panipuri" class="img-color">
+                        <div class="eraser-overlay"></div>
+                    </div>
+                    <div class="panel-caption">
+                        <span class="panel-title">Italian Panipuri</span>
+                        <p class="panel-desc">A beautiful marriage of street food thrill and creamy Italian flavors.</p>
+                    </div>
+                </div>
+
+                <div class="eraser-card">
+                    <div class="eraser-img-wrapper">
+                        <img src="assets/pasta.png" alt="Gourmet White Pasta" class="img-bw">
+                        <img src="assets/pasta.png" alt="Gourmet White Pasta" class="img-color">
+                        <div class="eraser-overlay"></div>
+                    </div>
+                    <div class="panel-caption">
+                        <span class="panel-title">Gourmet White Pasta</span>
+                        <p class="panel-desc">Rich, creamy sauce with premium herbs and fresh vegetables.</p>
+                    </div>
+                </div>
+
+                <div class="eraser-card">
+                    <div class="eraser-img-wrapper">
+                        <img src="assets/samosadilla.png" alt="Samosadilla" class="img-bw">
+                        <img src="assets/samosadilla.png" alt="Samosadilla" class="img-color">
+                        <div class="eraser-overlay"></div>
+                    </div>
+                    <div class="panel-caption">
+                        <span class="panel-title">Samosadilla</span>
+                        <p class="panel-desc">Samosa crunch meets cheesy quesadilla goodness.</p>
+                    </div>
+                </div>
+
+                <div class="eraser-card">
+                    <div class="eraser-img-wrapper">
+                        <img src="assets/pizza.png" alt="Farmhouse Pizza" class="img-bw">
+                        <img src="assets/pizza.png" alt="Farmhouse Pizza" class="img-color">
+                        <div class="eraser-overlay"></div>
+                    </div>
+                    <div class="panel-caption">
+                        <span class="panel-title">Farmhouse Pizza</span>
+                        <p class="panel-desc">Wood-fired style crust loaded with fresh farm vegetables.</p>
+                    </div>
+                </div>
+
+                <div class="eraser-card">
+                    <div class="eraser-img-wrapper">
+                        <img src="assets/ricebowl.png" alt="Mexican Rice Bowl" class="img-bw">
+                        <img src="assets/ricebowl.png" alt="Mexican Rice Bowl" class="img-color">
+                        <div class="eraser-overlay"></div>
+                    </div>
+                    <div class="panel-caption">
+                        <span class="panel-title">Mexican Rice Bowl</span>
+                        <p class="panel-desc">Hearty bowl of seasoned rice, beans, salsa, and sour cream.</p>
+                    </div>
+                </div>
+
+                <div class="eraser-card">
+                    <div class="eraser-img-wrapper">
+                        <img src="assets/shake.png" alt="Nutella Thick Shake" class="img-bw">
+                        <img src="assets/shake.png" alt="Nutella Thick Shake" class="img-color">
+                        <div class="eraser-overlay"></div>
+                    </div>
+                    <div class="panel-caption">
+                        <span class="panel-title">Nutella Thick Shake</span>
+                        <p class="panel-desc">Indulgent hazelnut chocolate blended into a creamy shake.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Connectivity Section -->
+        <section id="visit" class="connect">
+            <div class="connect-grid">
+                <div class="info-card map-card">
+                    <h3>Find Us</h3>
+                    <p><i class="fa-solid fa-location-dot"></i> Opposite Galleria Mall, Akota, Vadodara, Gujarat</p>
+                    <p><i class="fa-regular fa-clock"></i> Open Daily: 11:00 AM - 11:00 PM</p>
+                    <a href="https://www.google.com/maps/dir//The+Tulip+Touch+Cafe,+Opposite+Galleria+Mall,+Akota,+Vadodara,+Gujarat" target="_blank" class="btn btn-outline btn-full">
+                        <i class="fa-solid fa-map-location-dot"></i> Navigate with Google Maps
+                    </a>
+                </div>
+                
+                <div class="info-card social-card">
+                    <h3>Connect With Us</h3>
+                    <div class="social-links">
+                        <a href="https://instagram.com" target="_blank" class="social-btn instagram"><i class="fa-brands fa-instagram"></i> Instagram</a>
+                        <a href="https://facebook.com" target="_blank" class="social-btn facebook"><i class="fa-brands fa-facebook-f"></i> Facebook</a>
+                        <a href="https://www.zomato.com/vadodara/the-tulip-touch-cafe-akota" target="_blank" class="social-btn zomato"><i class="fa-solid fa-utensils"></i> Zomato</a>
+                        <a href="https://www.swiggy.com/city/vadodara/the-tulip-touch-cafe-akota-rest874908" target="_blank" class="social-btn swiggy"><i class="fa-solid fa-motorcycle"></i> Swiggy</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="assets/logo.png" alt="Logo">
+                <h2>Tulip Touch Café</h2>
+            </div>
+            <p>© 2026 The Tulip Touch Café. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp AI Agent Widget -->
+    <div class="wa-widget" id="wa-widget">
+        <div class="wa-tooltip">Hi! How can I help you today?</div>
+        <a href="https://wa.me/919876543210?text=Hello!%20I%20would%20like%20to%20know%20more%20about%20The%20Tulip%20Touch%20Cafe." target="_blank" class="wa-btn">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
